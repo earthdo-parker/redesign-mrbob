@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Program & Pendaftaran Online — Mr.BOB Kampung Inggris Pare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              primary: '#D9232E',
+              hover: '#B91C1C',
+              navy: '#1E293B',
+              amber: '#F59E0B',
+              surface: '#F8FAFC',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-body text-slate-700 bg-brand-surface antialiased">
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-brand-primary flex items-center justify-center text-white font-heading font-extrabold text-xl">B</div>
+        <div>
+          <span class="font-heading font-extrabold text-xl text-brand-navy block leading-none">Mr.BOB</span>
+          <span class="text-xs font-medium text-slate-500">Kampung Inggris Pare</span>
+        </div>
+      </a>
+      <a href="index.html" class="text-sm font-semibold text-slate-600 hover:text-brand-primary transition">
+        ← Kembali ke Beranda
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 space-y-16">
+    <!-- TABEL PERBANDINGAN PAKET -->
+    <section class="space-y-6">
+      <div class="max-w-2xl">
+        <span class="text-brand-primary font-semibold text-sm uppercase tracking-wider">Perbandingan Fasilitas</span>
+        <h1 class="font-heading font-extrabold text-2xl sm:text-4xl text-brand-navy mt-1">Detail Kurikulum & Biaya Paket Belajar</h1>
+        <p class="text-slate-600 text-sm sm:text-base mt-2">Bandingkan jadwal pertemuan dan fasilitas masing-masing program sebelum mengisi formulir pendaftaran.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 overflow-x-auto shadow-sm">
+        <table class="w-full text-left border-collapse min-w-[640px]">
+          <thead>
+            <tr class="bg-brand-navy text-white text-sm font-heading">
+              <th class="p-4">Aspek Program</th>
+              <th class="p-4">Speak Up 2 Minggu</th>
+              <th class="p-4 bg-brand-primary">Master Speaking 1 Bulan</th>
+              <th class="p-4">Intensif TOEFL / IELTS</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-sm">
+            <tr>
+              <td class="p-4 font-semibold text-brand-navy">Durasi Belajar</td>
+              <td class="p-4">2 Minggu (14 Hari)</td>
+              <td class="p-4 font-semibold">1 Bulan (30 Hari)</td>
+              <td class="p-4">1 Bulan (30 Hari)</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-semibold text-brand-navy">Intensitas Kelas</td>
+              <td class="p-4">5x Pertemuan / Hari</td>
+              <td class="p-4 font-semibold">6x Pertemuan / Hari</td>
+              <td class="p-4">5x Kelas + Weekly Scoring</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-semibold text-brand-navy">Asrama Camp English Area</td>
+              <td class="p-4 text-emerald-600 font-medium">✓ Termasuk</td>
+              <td class="p-4 text-emerald-600 font-medium">✓ Termasuk + Tutor Camp</td>
+              <td class="p-4 text-emerald-600 font-medium">✓ Termasuk</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-semibold text-brand-navy">Periode Masuk</td>
+              <td class="p-4">Tanggal 10 & 25 Setiap Bulan</td>
+              <td class="p-4">Tanggal 10 & 25 Setiap Bulan</td>
+              <td class="p-4">Tanggal 10 & 25 Setiap Bulan</td>
+            </tr>
+            <tr>
+              <td class="p-4 font-semibold text-brand-navy">Investasi Biaya</td>
+              <td class="p-4 font-heading font-bold text-brand-navy">Rp 1.150.000</td>
+              <td class="p-4 font-heading font-bold text-brand-primary">Rp 1.850.000</td>
+              <td class="p-4 font-heading font-bold text-brand-navy">Rp 2.050.000 – 2.450.000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- FORMULIR PENDAFTARAN ONLINE -->
+    <section id="form-pendaftaran" class="grid lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-5 space-y-4">
+        <span class="text-brand-primary font-semibold text-sm uppercase tracking-wider">Pendaftaran Online</span>
+        <h2 class="font-heading font-bold text-2xl sm:text-3xl text-brand-navy">Amankan Kuota Kelas Anda Sekarang</h2>
+        <p class="text-sm text-slate-600 leading-relaxed">
+          Isi data diri di samping untuk terhubung langsung dengan Admin Pendaftaran Mr.BOB di WhatsApp. Anda juga bisa meminta bantuan layanan penjemputan dari Stasiun Kediri atau Bandara Juanda.
+        </p>
+        <div class="p-5 rounded-2xl bg-white border border-slate-200 space-y-2">
+          <p class="font-heading font-bold text-sm text-brand-navy">Info Layanan Penjemputan</p>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            Tersedia tim penjemputan resmi dari Stasiun Kediri, Terminal Pare, dan Bandara Internasional Juanda Surabaya langsung menuju asrama Camp Mr.BOB.
+          </p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+        <form id="registration-form" novalidate class="space-y-5">
+          <div>
+            <label for="nama" class="block text-sm font-semibold text-brand-navy mb-1.5">Nama Lengkap *</label>
+            <input type="text" id="nama" placeholder="Contoh: Ahmad Ardo Rifki Safitra" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-primary focus:ring-2 focus:ring-red-100 transition" />
+            <p id="error-nama" class="hidden text-xs text-red-600 mt-1">Nama lengkap wajib diisi.</p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="whatsapp" class="block text-sm font-semibold text-brand-navy mb-1.5">Nomor WhatsApp Aktif *</label>
+              <input type="tel" id="whatsapp" placeholder="Contoh: 081234567890" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-primary focus:ring-2 focus:ring-red-100 transition" />
+              <p id="error-whatsapp" class="hidden text-xs text-red-600 mt-1">Nomor WhatsApp wajib diisi.</p>
+            </div>
+
+            <div>
+              <label for="asal" class="block text-sm font-semibold text-brand-navy mb-1.5">Asal Kota / Instansi *</label>
+              <input type="text" id="asal" placeholder="Contoh: Surabaya" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-primary focus:ring-2 focus:ring-red-100 transition" />
+              <p id="error-asal" class="hidden text-xs text-red-600 mt-1">Asal kota wajib diisi.</p>
+            </div>
+          </div>
+
+          <div>
+            <label for="paket" class="block text-sm font-semibold text-brand-navy mb-1.5">Pilihan Paket Belajar *</label>
+            <select id="paket" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-brand-primary focus:ring-2 focus:ring-red-100 transition">
+              <option value="Paket Speak Up 2 Minggu">Paket Speak Up 2 Minggu (Rp 1.150.000)</option>
+              <option value="Paket Master Speaking 1 Bulan" selected>Paket Master Speaking 1 Bulan (Rp 1.850.000)</option>
+              <option value="Paket Fluency 2-3 Bulan">Paket Fluency 2–3 Bulan (Rp 3.300.000)</option>
+              <option value="Paket Intensif TOEFL">Paket Intensif TOEFL (Rp 2.050.000)</option>
+              <option value="Paket Akselerasi IELTS">Paket Akselerasi IELTS (Rp 2.450.000)</option>
+              <option value="Paket Holiday & Rombongan">Paket Holiday & Rombongan (Rp 1.250.000)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="catatan" class="block text-sm font-semibold text-brand-navy mb-1.5">Catatan Tambahan (Opsional)</label>
+            <textarea id="catatan" rows="3" placeholder="Tuliskan rencana periode masuk (tanggal 10 / 25) atau kebutuhan penjemputan..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-brand-primary focus:ring-2 focus:ring-red-100 transition"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-primary hover:bg-brand-hover text-white font-semibold text-sm shadow-md transition">
+            Kirim Pendaftaran ke WhatsApp Admin
+          </button>
+
+          <div id="form-success" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm">
+            Data valid! Mengarahkan Anda ke WhatsApp Admin Mr.BOB...
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

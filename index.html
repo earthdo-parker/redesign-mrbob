@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mr.BOB Kampung Inggris Pare — Spesialis Terapi Ngomong Inggris</title>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              primary: '#D9232E',
+              hover: '#B91C1C',
+              navy: '#1E293B',
+              amber: '#F59E0B',
+              surface: '#F8FAFC',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-body text-slate-700 bg-white antialiased">
+
+  <!-- STICKY NAVBAR -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-brand-primary flex items-center justify-center text-white font-heading font-extrabold text-xl shadow-sm">
+          B
+        </div>
+        <div>
+          <span class="font-heading font-extrabold text-xl text-brand-navy tracking-tight block leading-none">Mr.BOB</span>
+          <span class="text-xs font-medium text-slate-500">Kampung Inggris Pare</span>
+        </div>
+      </a>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="index.html" class="text-brand-primary font-semibold">Beranda</a>
+        <a href="#program" class="hover:text-brand-primary transition">Program Belajar</a>
+        <a href="#keunggulan" class="hover:text-brand-primary transition">Keunggulan</a>
+        <a href="#testimoni" class="hover:text-brand-primary transition">Testimoni</a>
+        <a href="#artikel" class="hover:text-brand-primary transition">Artikel</a>
+      </nav>
+
+      <!-- Desktop CTA -->
+      <div class="hidden md:flex items-center gap-3">
+        <a href="program.html" class="px-5 py-2.5 rounded-xl bg-brand-primary hover:bg-brand-hover text-white font-semibold text-sm shadow-sm transition">
+          Daftar Sekarang
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path id="hamburger-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3">
+      <a href="index.html" class="block py-2 text-brand-primary font-semibold">Beranda</a>
+      <a href="#program" class="block py-2 text-slate-700 hover:text-brand-primary font-medium">Program Belajar</a>
+      <a href="#keunggulan" class="block py-2 text-slate-700 hover:text-brand-primary font-medium">Keunggulan</a>
+      <a href="#testimoni" class="block py-2 text-slate-700 hover:text-brand-primary font-medium">Testimoni</a>
+      <a href="#artikel" class="block py-2 text-slate-700 hover:text-brand-primary font-medium">Artikel</a>
+      <div class="pt-2">
+        <a href="program.html" class="block w-full text-center px-5 py-3 rounded-xl bg-brand-primary text-white font-semibold text-sm">
+          Konsultasi & Daftar Paket
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="bg-gradient-to-b from-slate-50 to-white py-14 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <!-- Trust Badge -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs sm:text-sm font-semibold">
+          <span>⭐ Rating 5.0 Ulasan Google</span>
+          <span>•</span>
+          <span>30.795+ Alumni Sejak 2011</span>
+        </div>
+
+        <h1 class="font-heading font-extrabold text-3xl sm:text-5xl lg:text-[52px] text-brand-navy leading-[1.15] tracking-tight">
+          Jadi Lebih <span class="text-brand-primary">"Pe-De"</span> Ngomong Inggris Tanpa Takut Salah
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+          Spesialis Terapi Ngomong Inggris di Pare, Kediri. Metode belajar interaktif, seru, dan suportif—cocok bahkan jika kemampuan bahasa Inggris Anda saat ini masih dari nol.
+        </p>
+
+        <!-- Dual CTA -->
+        <div class="flex flex-col sm:flex-row gap-4 pt-2">
+          <a href="#program" class="px-7 py-3.5 rounded-xl bg-brand-primary hover:bg-brand-hover text-white font-semibold text-center shadow-md shadow-red-600/20 transition">
+            Lihat Paket Belajar
+          </a>
+          <a href="https://wa.me/6285784819391?text=Halo%20Admin%20Mr.BOB,%20saya%20ingin%20konsultasi%20program%20kursus" target="_blank" class="px-7 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-brand-navy border border-slate-300 font-semibold text-center transition">
+            Tanya Admin WhatsApp
+          </a>
+        </div>
+
+        <!-- Mini Stats -->
+        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200 max-w-lg">
+          <div>
+            <p class="font-heading font-extrabold text-2xl text-brand-navy">15+ Thn</p>
+            <p class="text-xs text-slate-500">Pengalaman Mengajar</p>
+          </div>
+          <div>
+            <p class="font-heading font-extrabold text-2xl text-brand-navy">30.795+</p>
+            <p class="text-xs text-slate-500">Alumni Nusantara</p>
+          </div>
+          <div>
+            <p class="font-heading font-extrabold text-2xl text-brand-navy">100%</p>
+            <p class="text-xs text-slate-500">Lingkungan English Area</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual Card -->
+      <div class="lg:col-span-5">
+        <div class="relative rounded-3xl overflow-hidden bg-brand-navy shadow-2xl border-4 border-white">
+          <div class="aspect-[4/3] bg-gradient-to-br from-brand-primary via-red-700 to-brand-navy p-8 flex flex-col justify-between text-white">
+            <div class="flex justify-between items-start">
+              <span class="px-3 py-1 rounded-lg bg-white/15 backdrop-blur text-xs font-semibold">English Camp & Speaking Therapy</span>
+              <span class="px-3 py-1 rounded-lg bg-brand-amber text-brand-navy text-xs font-bold">Periode Baru Dibuka</span>
+            </div>
+            <div class="space-y-2 my-auto py-6">
+              <p class="text-red-100 text-sm font-medium">Filosofi Belajar Mr.BOB</p>
+              <blockquote class="font-heading font-bold text-xl sm:text-2xl leading-snug">
+                “We just want to make you Happy, Relaxed & Fun with English.”
+              </blockquote>
+            </div>
+            <div class="bg-white/10 backdrop-blur rounded-2xl p-4 flex items-center justify-between">
+              <div>
+                <p class="text-xs text-red-100">Lokasi Kampus Utama</p>
+                <p class="font-semibold text-sm">Kampung Inggris Pare, Kediri – Jawa Timur</p>
+              </div>
+              <a href="program.html" class="px-4 py-2 rounded-lg bg-white text-brand-primary font-bold text-xs hover:bg-slate-100 transition">
+                Cek Jadwal →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNER INSTANSI -->
+  <section class="py-10 border-y border-slate-200 bg-brand-surface">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-6">
+        Dipercaya oleh Puluhan Sekolah, Universitas & Instansi Pemerintah
+      </p>
+      <div class="flex flex-wrap justify-center items-center gap-6 sm:gap-10 text-sm font-heading font-bold text-slate-400">
+        <span class="px-4 py-2 bg-white rounded-lg border border-slate-200">KEMENKES RI</span>
+        <span class="px-4 py-2 bg-white rounded-lg border border-slate-200">POLTEKKES SURAKARTA</span>
+        <span class="px-4 py-2 bg-white rounded-lg border border-slate-200">POLTEK PELAYARAN SBY</span>
+        <span class="px-4 py-2 bg-white rounded-lg border border-slate-200">UNIMUS SEMARANG</span>
+        <span class="px-4 py-2 bg-white rounded-lg border border-slate-200">NURUL FIKRI BOGOR</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEUNGGULAN METODE -->
+  <section id="keunggulan" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+        <span class="text-brand-primary font-semibold text-sm uppercase tracking-wider">Kenapa Memilih Mr.BOB?</span>
+        <h2 class="font-heading font-bold text-2xl sm:text-4xl text-brand-navy">Metode Belajar yang Menghilangkan Rasa Malu</h2>
+        <p class="text-slate-600 text-sm sm:text-base">Dirancang khusus untuk membangun refleks berbicara bahasa Inggris dalam suasana yang suportif.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl border border-slate-200 bg-white hover:border-brand-primary/40 hover:shadow-lg transition space-y-3">
+          <div class="w-12 h-12 rounded-xl bg-red-50 text-brand-primary flex items-center justify-center font-bold text-xl">01</div>
+          <h3 class="font-heading font-bold text-lg text-brand-navy">Terapi Ngomong</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Fokus melatih keberanian bicara sejak hari pertama tanpa takut ditertawakan atau disalahkan grammar-nya.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-white hover:border-brand-primary/40 hover:shadow-lg transition space-y-3">
+          <div class="w-12 h-12 rounded-xl bg-amber-50 text-brand-amber flex items-center justify-center font-bold text-xl">02</div>
+          <h3 class="font-heading font-bold text-lg text-brand-navy">Camp English Area</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Asrama nyaman dengan pendampingan tutor 24 jam yang membiasakan komunikasi harian berbahasa Inggris.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-white hover:border-brand-primary/40 hover:shadow-lg transition space-y-3">
+          <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-xl">03</div>
+          <h3 class="font-heading font-bold text-lg text-brand-navy">Fun & Happy Saturday</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Pembelajaran dikemas lewat games, roleplay, dan kegiatan outbound akhir pekan agar bebas dari rasa jenuh.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-white hover:border-brand-primary/40 hover:shadow-lg transition space-y-3">
+          <div class="w-12 h-12 rounded-xl bg-slate-100 text-brand-navy flex items-center justify-center font-bold text-xl">04</div>
+          <h3 class="font-heading font-bold text-lg text-brand-navy">Garansi Mengulang</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Komitmen kualitas pembelajaran dengan dukungan sertifikat resmi dan fasilitas pendampingan terstruktur.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KATALOG PAKET BELAJAR (PENGGANTI BROSUR STATIS) -->
+  <section id="program" class="py-16 lg:py-24 bg-brand-surface border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div class="space-y-2">
+          <span class="text-brand-primary font-semibold text-sm uppercase tracking-wider">Katalog Program Kursus</span>
+          <h2 class="font-heading font-bold text-2xl sm:text-4xl text-brand-navy">Pilih Paket Sesuai Target Anda</h2>
+        </div>
+
+        <!-- Filter Tabs JS -->
+        <div id="filter-tabs" class="flex flex-wrap gap-2">
+          <button data-filter="all" class="filter-btn active px-4 py-2 rounded-xl text-sm font-semibold bg-brand-primary text-white transition">
+            Semua Paket
+          </button>
+          <button data-filter="reguler" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-brand-primary transition">
+            Reguler (2 Minggu – 3 Bulan)
+          </button>
+          <button data-filter="tes" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-brand-primary transition">
+            TOEFL & IELTS
+          </button>
+          <button data-filter="khusus" class="filter-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-brand-primary transition">
+            Holiday & Rombongan
+          </button>
+        </div>
+      </div>
+
+      <!-- Grid Kartu Paket -->
+      <div id="program-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card 1 -->
+        <div data-category="reguler" class="program-card bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-xl transition">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-red-50 text-brand-primary">Reguler • 2 Minggu</span>
+              <span class="text-xs font-medium text-slate-500">Cocok Libur Semester</span>
+            </div>
+            <h3 class="font-heading font-bold text-xl text-brand-navy mb-2">Paket Speak Up 2 Minggu</h3>
+            <p class="text-sm text-slate-600 mb-5">Program intensif pembangun rasa percaya diri berbicara aktif dari tingkat dasar.</p>
+            <div class="mb-6 pb-6 border-b border-slate-100">
+              <span class="text-xs text-slate-500 block">Mulai dari</span>
+              <span class="font-heading font-extrabold text-2xl text-brand-navy">Rp 1.150.000</span>
+              <span class="text-xs text-slate-500"> / paket lengkap</span>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+              <li>✓ 5x Pertemuan Kelas / Hari</li>
+              <li>✓ Asrama Camp English Area</li>
+              <li>✓ Modul, Kaos & Sertifikat Resmi</li>
+              <li>✓ Morning Club & Diary Speaking</li>
+            </ul>
+          </div>
+          <a href="program.html?paket=Paket%20Speak%20Up%202%20Minggu" class="block w-full py-3 rounded-xl bg-brand-primary hover:bg-brand-hover text-white font-semibold text-sm text-center transition">
+            Daftar Paket Ini
+          </a>
+        </div>
+
+        <!-- Card 2 (Best Seller) -->
+        <div data-category="reguler" class="program-card bg-white rounded-2xl border-2 border-brand-primary p-6 flex flex-col justify-between shadow-lg relative">
+          <span class="absolute -top-3 right-6 px-3 py-1 rounded-full bg-brand-amber text-brand-navy text-xs font-bold shadow-sm">
+            Paling Diminati
+          </span>
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-red-50 text-brand-primary">Reguler • 1 Bulan</span>
+              <span class="text-xs font-medium text-slate-500">Best Seller</span>
+            </div>
+            <h3 class="font-heading font-bold text-xl text-brand-navy mb-2">Paket Master Speaking 1 Bulan</h3>
+            <p class="text-sm text-slate-600 mb-5">Kurikulum komprehensif mencakup Speaking, Pronunciation, Grammar terapan, dan Public Speaking.</p>
+            <div class="mb-6 pb-6 border-b border-slate-100">
+              <span class="text-xs text-slate-500 block">Mulai dari</span>
+              <span class="font-heading font-extrabold text-2xl text-brand-navy">Rp 1.850.000</span>
+              <span class="text-xs text-slate-500"> / paket lengkap</span>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+              <li>✓ 6x Pertemuan Kelas / Hari</li>
+              <li>✓ Camp English Area + Tutor Pendamping</li>
+              <li>✓ Weekly Exam & Happy Saturday</li>
+              <li>✓ Sertifikat Kelulusan & Modul Lengkap</li>
+            </ul>
+          </div>
+          <a href="program.html?paket=Paket%20Master%20Speaking%201%20Bulan" class="block w-full py-3 rounded-xl bg-brand-primary hover:bg-brand-hover text-white font-semibold text-sm text-center transition">
+            Daftar Paket Ini
+          </a>
+        </div>
+
+        <!-- Card 3 -->
+        <div data-category="reguler" class="program-card bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-xl transition">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-red-50 text-brand-primary">Reguler • 2–3 Bulan</span>
+              <span class="text-xs font-medium text-slate-500">Zero to Hero</span>
+            </div>
+            <h3 class="font-heading font-bold text-xl text-brand-navy mb-2">Paket Fluency 2–3 Bulan</h3>
+            <p class="text-sm text-slate-600 mb-5">Dirancang untuk menguasai kelancaran berbicara tingkat lanjut hingga persiapan kerja & wawancara.</p>
+            <div class="mb-6 pb-6 border-b border-slate-100">
+              <span class="text-xs text-slate-500 block">Mulai dari</span>
+              <span class="font-heading font-extrabold text-2xl text-brand-navy">Rp 3.300.000</span>
+              <span class="text-xs text-slate-500"> / paket lengkap</span>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+              <li>✓ Pendampingan Bertahap dari Dasar</li>
+              <li>✓ Simulasi Job Interview & Presentasi</li>
+              <li>✓ Camp English Area & Laundry</li>
+              <li>✓ Garansi Mengulang Materi</li>
+            </ul>
+          </div>
+          <a href="program.html?paket=Paket%20Fluency%202-3%20Bulan" class="block w-full py-3 rounded-xl bg-brand-primary hover:bg-brand-hover text-white font-semibold text-sm text-center transition">
+            Daftar Paket Ini
+          </a>
+        </div>
+
+        <!-- Card 4 -->
+        <div data-category="tes" class="program-card bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-xl transition">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-blue-50 text-blue-700">Persiapan Tes • 1 Bulan</span>
+              <span class="text-xs font-medium text-slate-500">Skor Target</span>
+            </div>
+            <h3 class="font-heading font-bold text-xl text-brand-navy mb-2">Paket Intensif TOEFL</h3>
+            <p class="text-sm text-slate-600 mb-5">Bedah strategi Listening, Structure, dan Reading untuk syarat kelulusan kuliah maupun CPNS/BUMN.</p>
+            <div class="mb-6 pb-6 border-b border-slate-100">
+              <span class="text-xs text-slate-500 block">Mulai dari</span>
+              <span class="font-heading font-extrabold text-2xl text-brand-navy">Rp 2.050.000</span>
+              <span class="text-xs text-slate-500"> / paket lengkap</span>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+              <li>✓ Pre-Test & Weekly Scoring Simulation</li>
+              <li>✓ Trik Cepat Menjawab Soal Grammar</li>
+              <li>✓ Asrama Camp English Area</li>
+              <li>✓ Sertifikat TOEFL Prediction</li>
+            </ul>
+          </div>
+          <a href="program.html?paket=Paket%20Intensif%20TOEFL" class="block w-full py-3 rounded-xl bg-brand-primary hover:bg-brand-hover text-white font-semibold text-sm text-center transition">
+            Daftar Paket Ini
+          </a>
+        </div>
+
+        <!-- Card 5 -->
+        <div data-category="tes" class="program-card bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-xl transition">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-blue-50 text-blue-700">Persiapan Beasiswa</span>
+              <span class="text-xs font-medium text-slate-500">Band Target</span>
+            </div>
+            <h3 class="font-heading font-bold text-xl text-brand-navy mb-2">Paket Akselerasi IELTS</h3>
+            <p class="text-sm text-slate-600 mb-5">Latihan intensif Academic Writing, Speaking Interview, Reading, dan Listening untuk studi luar negeri.</p>
+            <div class="mb-6 pb-6 border-b border-slate-100">
+              <span class="text-xs text-slate-500 block">Mulai dari</span>
+              <span class="font-heading font-extrabold text-2xl text-brand-navy">Rp 2.450.000</span>
+              <span class="text-xs text-slate-500"> / paket lengkap</span>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+              <li>✓ Koreksi Personal Writing Task 1 & 2</li>
+              <li>✓ Simulasi 1-on-1 Speaking Test</li>
+              <li>✓ Camp English Area & Modul IELTS</li>
+              <li>✓ Konsultasi Rencana Studi</li>
+            </ul>
+          </div>
+          <a href="program.html?paket=Paket%20Akselerasi%20IELTS" class="block w-full py-3 rounded-xl bg-brand-primary hover:bg-brand-hover text-white font-semibold text-sm text-center transition">
+            Daftar Paket Ini
+          </a>
+        </div>
+
+        <!-- Card 6 -->
+        <div data-category="khusus" class="program-card bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-xl transition">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-800">Instansi & Liburan</span>
+              <span class="text-xs font-medium text-slate-500">Custom Jadwal</span>
+            </div>
+            <h3 class="font-heading font-bold text-xl text-brand-navy mb-2">Paket Holiday & Rombongan</h3>
+            <p class="text-sm text-slate-600 mb-5">Program khusus pelajar SD/SMP/SMA, mahasiswa, atau rombongan sekolah/instansi dengan kegiatan outbound.</p>
+            <div class="mb-6 pb-6 border-b border-slate-100">
+              <span class="text-xs text-slate-500 block">Mulai dari</span>
+              <span class="font-heading font-extrabold text-2xl text-brand-navy">Rp 1.250.000</span>
+              <span class="text-xs text-slate-500"> / peserta</span>
+            </div>
+            <ul class="space-y-2.5 text-sm text-slate-600 mb-6">
+              <li>✓ Penjemputan Stasiun/Bandara</li>
+              <li>✓ Makan 3x Sehari & Penginapan Camp</li>
+              <li>✓ Outbound Edukatif & Wisata Kediri</li>
+              <li>✓ Laporan Evaluasi untuk Sekolah</li>
+            </ul>
+          </div>
+          <a href="program.html?paket=Paket%20Holiday%20%26%20Rombongan" class="block w-full py-3 rounded-xl bg-brand-primary hover:bg-brand-hover text-white font-semibold text-sm text-center transition">
+            Daftar Paket Ini
+          </a>
+        </div>
+      </div>
+
+      <div class="text-center mt-10">
+        <a href="program.html" class="inline-flex items-center gap-2 text-brand-primary font-semibold hover:underline">
+          Lihat Tabel Perbandingan Lengkap & Jadwal Masuk →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONI ALUMNI -->
+  <section id="testimoni" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+        <span class="text-brand-primary font-semibold text-sm uppercase tracking-wider">Cerita Alumni</span>
+        <h2 class="font-heading font-bold text-2xl sm:text-4xl text-brand-navy">Apa Kata Mereka Setelah Belajar di Mr.BOB?</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-brand-surface border border-slate-200 space-y-4">
+          <div class="text-brand-amber text-sm">★★★★★</div>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            “Awalnya grogi banget setiap diminta ngomong bahasa Inggris di depan kelas. Setelah 2 minggu ikut Speak Up di Mr.BOB, refleks bicara langsung kebentuk karena tutornya super asyik!”
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <div class="w-10 h-10 rounded-full bg-brand-primary text-white font-bold flex items-center justify-center text-sm">AR</div>
+            <div>
+              <p class="font-heading font-bold text-sm text-brand-navy">Ardo Rifki</p>
+              <p class="text-xs text-slate-500">Mahasiswa Sistem Informasi • Surabaya</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-brand-surface border border-slate-200 space-y-4">
+          <div class="text-brand-amber text-sm">★★★★★</div>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            “Suasana camp-nya hidup banget. Setiap pagi ada morning club dan setiap Sabtu ada outbound seru. Nggak kerasa sebulan penuh ngomong bahasa Inggris terus.”
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <div class="w-10 h-10 rounded-full bg-brand-navy text-white font-bold flex items-center justify-center text-sm">DN</div>
+            <div>
+              <p class="font-heading font-bold text-sm text-brand-navy">Diana Nissa</p>
+              <p class="text-xs text-slate-500">Alumni Paket 1 Bulan • Jakarta</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-brand-surface border border-slate-200 space-y-4">
+          <div class="text-brand-amber text-sm">★★★★★</div>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            “Kami mengirimkan rombongan siswa sekolah ke Mr.BOB dan hasilnya luar biasa. Siswa yang tadinya pasif sekarang berani presentasi pakai bahasa Inggris dengan percaya diri.”
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <div class="w-10 h-10 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center text-sm">TF</div>
+            <div>
+              <p class="font-heading font-bold text-sm text-brand-navy">Taufik Hidayat</p>
+              <p class="text-xs text-slate-500">Koordinator Rombongan Sekolah • Lampung</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTIKEL & TIPS BAHASA INGGRIS -->
+  <section id="artikel" class="py-16 lg:py-24 bg-brand-surface border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-end justify-between mb-10">
+        <div>
+          <span class="text-brand-primary font-semibold text-sm uppercase tracking-wider">Blog & Edukasi</span>
+          <h2 class="font-heading font-bold text-2xl sm:text-3xl text-brand-navy mt-1">Tips Bahasa Inggris Terbaru</h2>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-md transition">
+          <div class="h-40 bg-red-50 flex items-center justify-center text-brand-primary font-heading font-bold text-lg px-6 text-center">
+            Buy vs Purchase
+          </div>
+          <div class="p-6 space-y-2">
+            <span class="text-xs font-semibold text-brand-primary">Vocabulary • 25 Nov 2026</span>
+            <h3 class="font-heading font-bold text-lg text-brand-navy">Perbedaan Buy dan Purchase dalam Bahasa Inggris</h3>
+            <p class="text-sm text-slate-600">Pelajari konteks penggunaan kata buy untuk percakapan sehari-hari dan purchase untuk situasi formal.</p>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-md transition">
+          <div class="h-40 bg-amber-50 flex items-center justify-center text-amber-800 font-heading font-bold text-lg px-6 text-center">
+            Compliment vs Complement
+          </div>
+          <div class="p-6 space-y-2">
+            <span class="text-xs font-semibold text-brand-primary">Common Mistakes • 22 Nov 2026</span>
+            <h3 class="font-heading font-bold text-lg text-brand-navy">Arti dan Perbedaan Compliment vs Complement</h3>
+            <p class="text-sm text-slate-600">Cara membedakan kata pujian dan pelengkap yang pelafalannya hampir identik.</p>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-md transition">
+          <div class="h-40 bg-slate-100 flex items-center justify-center text-brand-navy font-heading font-bold text-lg px-6 text-center">
+            Panduan Persiapan ke Pare
+          </div>
+          <div class="p-6 space-y-2">
+            <span class="text-xs font-semibold text-brand-primary">Info Kampung Inggris</span>
+            <h3 class="font-heading font-bold text-lg text-brand-navy">Checklist Barang Wajib Sebelum Berangkat ke Pare</h3>
+            <p class="text-sm text-slate-600">Daftar perlengkapan penting mulai dari dokumen pendaftaran hingga rute penjemputan dari Stasiun Kediri.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER 4 KOLOM -->
+  <footer class="bg-brand-navy text-slate-300 pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-700">
+      <div class="space-y-4">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-lg bg-brand-primary flex items-center justify-center text-white font-heading font-extrabold">B</div>
+          <span class="font-heading font-extrabold text-xl text-white">Mr.BOB</span>
+        </div>
+        <p class="text-sm text-slate-400 leading-relaxed">
+          Lembaga kursus bahasa Inggris terbaik di Kampung Inggris Pare, Kediri sejak 2011. Spesialis Terapi Ngomong Inggris yang rileks, seru, dan membangun rasa percaya diri.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-heading font-bold text-white mb-4">Program Unggulan</h4>
+        <ul class="space-y-2.5 text-sm text-slate-400">
+          <li><a href="program.html" class="hover:text-white transition">Paket Reguler 2 Minggu – 3 Bulan</a></li>
+          <li><a href="program.html" class="hover:text-white transition">Paket Persiapan TOEFL & IELTS</a></li>
+          <li><a href="program.html" class="hover:text-white transition">Paket Holiday & Liburan Sekolah</a></li>
+          <li><a href="program.html" class="hover:text-white transition">Paket Rombongan Instansi</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-heading font-bold text-white mb-4">Layanan
